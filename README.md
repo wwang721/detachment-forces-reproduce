@@ -1,5 +1,7 @@
 # Supplementary code & data - Divergence of detachment forces in the finite Voronoi model
 
+<a href="https://doi.org/10.1039/D6SM00409A"><img src="/.github/cover_d6sm90203k.png" height="250" alt="Cover" align="right"></a>
+
 [![Soft Matter](https://img.shields.io/badge/DOI-10.1039%2FD6SM00409A-blue)](https://doi.org/10.1039/D6SM00409A)
 [![arXiv:2604.15481](https://img.shields.io/badge/arXiv-2604.15481-grey.svg?colorB=a42c25&logo=arxiv)](https://doi.org/10.48550/arXiv.2604.15481)
 [![CI](https://github.com/wwang721/detachment-forces-reproduce/actions/workflows/ci.yml/badge.svg)](https://github.com/wwang721/detachment-forces-reproduce/actions/workflows/ci.yml)
@@ -7,7 +9,8 @@
 
 These are the code and data required to reproduce the results in the paper:
 
-- ***Divergence of detachment forces in the finite Voronoi model***, Wei Wang (汪巍) and Brian A. Camley, [Soft Matter (2026)](https://doi.org/10.1039/D6SM00409A).
+<a href="https://doi.org/10.1039/D6SM00409A"><img src="/.github/cover.svg" height="22" alt="Cover Article"></a>
+- ***Divergence of detachment forces in the finite Voronoi model***, Wei Wang (汪巍) and Brian A. Camley, [Soft Matter **22**, 8097 (2026)](https://doi.org/10.1039/D6SM00409A).
 
 Preprint version available on **arXiv**: [arXiv:2604.15481](https://doi.org/10.48550/arXiv.2604.15481).
 
